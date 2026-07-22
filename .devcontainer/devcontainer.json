@@ -1,0 +1,8 @@
+{
+    "name": "Data Science Environment",
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+    "postCreateCommand": "uv sync",
+    "remoteUser": "vscode"
+}
